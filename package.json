@@ -1,0 +1,22 @@
+{
+  "name": "auto-heal-testpack",
+  "version": "1.0.0",
+  "description": "Self-healing Playwright test automation with LLM integration",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "heal": "node src/heal-tests.js",
+    "serve": "python3 -m http.server 8080 --directory sample-website"
+  },
+  "dependencies": {
+    "@playwright/test": "^1.40.0",
+    "axios": "^1.6.0",
+    "cheerio": "^1.0.0-rc.12",
+    "diff": "^5.1.0"
+  },
+  "devDependencies": {
+    "playwright": "^1.40.0"
+  }
+}

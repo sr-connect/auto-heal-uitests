@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Test Results & Reports
+test-results/
+playwright-report/
+test-reports/
+
+# Test Backups (generated during healing)
+test-backups/
+
+# Healing Logs & Snapshots
+healing-log.json
+ui-snapshots/
+
+# Environment Variables
+.env
+.env.local
+
+# IDE Files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Temporary Files
+*.log
+*.tmp
+*.temp
+
+# Playwright Browser Downloads
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/

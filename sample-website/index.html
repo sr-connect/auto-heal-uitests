@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sample Interactive Website - Version 2</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1 id="main-heading">Welcome to Sample App</h1>
+        <nav>
+            <button id="ghar-button" class="nav-button">Home</button>
+            <button id="about-button" class="nav-button">About</button>
+            <button id="contact-button" class="nav-button">Contact</button>
+            <button id="profile-button" class="nav-button">Profile</button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="user-registration" class="form-section">
+            <h2>Create Account</h2>
+            <form id="signup-form">
+                <div class="form-group">
+                    <label for="user-name">Full Name:</label>
+                    <input type="text" id="user-name" name="fullname" required>
+                </div>
+                <div class="form-group">
+                    <label for="user-email">Email Address:</label>
+                    <input type="email" id="user-email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="user-password">Create Password:</label>
+                    <input type="password" id="user-password" name="password" required>
+                </div>
+                <div class="form-group">
+                    <label for="confirm-password">Confirm Password:</label>
+                    <input type="password" id="confirm-password" name="confirmPassword" required>
+                </div>
+                <button type="submit" id="create-account-btn">Create Account</button>
+            </form>
+        </section>
+
+        <section id="members-list" class="list-section">
+            <h2>Community Members</h2>
+            <ul id="members-display"></ul>
+        </section>
+
+        <section id="interactive-tools">
+            <h2>Interactive Tools</h2>
+            <button id="theme-switcher" class="action-btn">Switch Theme</button>
+            <button id="create-item" class="action-btn">Create Item</button>
+            <button id="open-dialog" class="action-btn">Open Dialog</button>
+            
+            <div id="content-container">
+                <h3>User Content</h3>
+                <div id="content-list"></div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Dialog -->
+    <div id="dialog-overlay" class="modal hidden">
+        <div class="modal-content">
+            <span id="dialog-close" class="close">&times;</span>
+            <h3>Information Dialog</h3>
+            <p>This is an updated modal dialog for testing purposes.</p>
+            <button id="dialog-ok">OK</button>
+            <button id="dialog-cancel">Cancel</button>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Sample Website v2.0</p>
+    </footer>
+
+    <script src="script-v2.js"></script>
+</body>
+</html>
